@@ -1,0 +1,29 @@
+{
+  "summary": {
+    "gray_box": {
+      "mean_insertion_auc": 0.6201251322302269,
+      "mean_deletion_auc": 0.3274428323703387
+    },
+    "dominant_color": {
+      "mean_insertion_auc": 0.6402908687566814,
+      "mean_deletion_auc": 0.3519615526599469
+    },
+    "gaussian_noise": {
+      "mean_insertion_auc": 0.5776610024018154,
+      "mean_deletion_auc": 0.33135033307029516
+    },
+    "rise": {
+      "mean_insertion_auc": 0.6345056470916024,
+      "mean_deletion_auc": 0.3373063213291355
+    }
+  },
+  "per_image_counts": 5,
+  "args": {
+    "data_dir": "imagenet",
+    "max_images": 5,
+    "out_dir": "experiment_results",
+    "seed": 42,
+    "rise_masks": 1000,
+    "eval_steps": 50
+  }
+}
